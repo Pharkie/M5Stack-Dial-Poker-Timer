@@ -52,7 +52,6 @@ void setup() {
   Serial.println("[BOOT] setup start");
 
   auto cfg = M5.config();
-  cfg.output_speaker = true; // ensure speaker output is enabled
   M5Dial.begin(cfg, true, false); // enableEncoder=true to init pins/ISRs
   Serial.println("[BOOT] M5Dial.begin ok");
 

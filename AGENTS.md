@@ -8,8 +8,8 @@ Scope: Entire repository
   - VS Code is already configured in `.vscode/settings.json` with `"platformio-ide.coreDir": "/Users/adamknowles/.platformio"`.
 
 - Builds
-- Build: `pio run -e dev`
-- Upload: `pio run -e dev -t upload`
+- Build: `pio run -e m5gfx`
+- Upload: `pio run -e m5gfx -t upload`
   - Monitor: `pio device monitor -b 115200`
 
 - Don’ts
